@@ -1,0 +1,252 @@
+{
+  "info": {
+    "_postman_id": "1be44f2b-252b-4c1a-b5f9-fcecfd096570",
+    "name": "Merchant Management API",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "_exporter_id": "48019966"
+  },
+  "item": [
+    {
+      "name": "login",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Authorization",
+            "value": "Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjZhM2E2OTRmNTNlNjk3OTRhMTFhMWJmYyIsImlhdCI6MTc4MjIyMzQ1NiwiZXhwIjoxNzgyMzA5ODU2fQ._u7fltugFaQZghKiAF50CAbMmbis_eyvsALcFEvcKAY",
+            "type": "text"
+          },
+          {
+            "key": "",
+            "value": "",
+            "type": "text",
+            "disabled": true
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n    \"email\":\"admin123@gmail.com\",\r\n    \"password\":\"admin12345\"\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "http://localhost:3000/api/auth/login",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "3000",
+          "path": [
+            "api",
+            "auth",
+            "login"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "category",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Authorization",
+            "value": "Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjZhM2E2OTRmNTNlNjk3OTRhMTFhMWJmYyIsImlhdCI6MTc4MjIxMzE4NCwiZXhwIjoxNzgyMjk5NTg0fQ.weMubOwmAz8ZqDxdbVjx_8HtyzQw2FBJakXhNbRXrLY",
+            "type": "text"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n    \"name\": \"rooms\"\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "http://localhost:3000/api/categories",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "3000",
+          "path": [
+            "api",
+            "categories"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "add merchants",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Authorization",
+            "value": "Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjZhM2E2OTRmNTNlNjk3OTRhMTFhMWJmYyIsImlhdCI6MTc4MjIxMzE4NCwiZXhwIjoxNzgyMjk5NTg0fQ.weMubOwmAz8ZqDxdbVjx_8HtyzQw2FBJakXhNbRXrLY",
+            "type": "text"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n  \"shopName\": \"ABC Store\",\r\n  \"phoneNumber\": \"9876543210\",\r\n  \"ownerName\": \"John Doe\",\r\n  \"category\": \"6a3a807a6f84040f1172e18c\"\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "http://localhost:3000/api/merchants",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "3000",
+          "path": [
+            "api",
+            "merchants"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "get all merchants",
+      "protocolProfileBehavior": {
+        "disableBodyPruning": true
+      },
+      "request": {
+        "method": "GET",
+        "header": [
+          {
+            "key": "Authorization",
+            "value": "Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjZhM2E2OTRmNTNlNjk3OTRhMTFhMWJmYyIsImlhdCI6MTc4MjIxMzE4NCwiZXhwIjoxNzgyMjk5NTg0fQ.weMubOwmAz8ZqDxdbVjx_8HtyzQw2FBJakXhNbRXrLY",
+            "type": "text"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": ""
+        },
+        "url": {
+          "raw": "http://localhost:3000/api/merchants",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "3000",
+          "path": [
+            "api",
+            "merchants"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "get single merchant",
+      "protocolProfileBehavior": {
+        "disableBodyPruning": true
+      },
+      "request": {
+        "method": "GET",
+        "header": [
+          {
+            "key": "Authorization",
+            "value": "Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjZhM2E2OTRmNTNlNjk3OTRhMTFhMWJmYyIsImlhdCI6MTc4MjIxMzE4NCwiZXhwIjoxNzgyMjk5NTg0fQ.weMubOwmAz8ZqDxdbVjx_8HtyzQw2FBJakXhNbRXrLY",
+            "type": "text"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": ""
+        },
+        "url": {
+          "raw": "http://localhost:3000/api/merchants/6a3a7294d4236e9114bb1348",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "3000",
+          "path": [
+            "api",
+            "merchants",
+            "6a3a7294d4236e9114bb1348"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "update merchant",
+      "request": {
+        "method": "PATCH",
+        "header": [
+          {
+            "key": "Authorization",
+            "value": "Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjZhM2E2OTRmNTNlNjk3OTRhMTFhMWJmYyIsImlhdCI6MTc4MjIxMzE4NCwiZXhwIjoxNzgyMjk5NTg0fQ.weMubOwmAz8ZqDxdbVjx_8HtyzQw2FBJakXhNbRXrLY",
+            "type": "text"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n    \"shopName\":\"xyz Bakery\"\r\n}"
+        },
+        "url": {
+          "raw": "http://localhost:3000/api/merchants/edit/6a3a7294d4236e9114bb1348",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "3000",
+          "path": [
+            "api",
+            "merchants",
+            "edit",
+            "6a3a7294d4236e9114bb1348"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "delete merchant",
+      "request": {
+        "method": "DELETE",
+        "header": [
+          {
+            "key": "Authorization",
+            "value": "Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjZhM2E2OTRmNTNlNjk3OTRhMTFhMWJmYyIsImlhdCI6MTc4MjIxMzE4NCwiZXhwIjoxNzgyMjk5NTg0fQ.weMubOwmAz8ZqDxdbVjx_8HtyzQw2FBJakXhNbRXrLY",
+            "type": "text"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n    \"shopName\":\"xyz Bakery\"\r\n}"
+        },
+        "url": {
+          "raw": "http://localhost:3000/api/merchants/6a3a7294d4236e9114bb1348",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "3000",
+          "path": [
+            "api",
+            "merchants",
+            "6a3a7294d4236e9114bb1348"
+          ]
+        }
+      },
+      "response": []
+    }
+  ]
+}
